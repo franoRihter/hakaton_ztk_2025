@@ -1,0 +1,4 @@
+anaconda/miniconda
+python = 3.14
+pip = 25.3
+ultralytics = 8.3.233
